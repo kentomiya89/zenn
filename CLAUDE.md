@@ -17,32 +17,40 @@ This is a Zenn content repository for publishing technical articles. Zenn is a J
 
 ## Common Commands
 
+### Setup
+```bash
+nvm use
+corepack enable pnpm
+pnpm install
+```
+Requires Node.js 22.12+ (pinned to 24 in `.nvmrc`). The pnpm version is pinned by `packageManager` in `package.json`.
+
 ### Preview content locally
 ```bash
-npx zenn preview
+pnpm zenn preview
 ```
 Opens a local preview server to view articles and books in the browser.
 
 ### Create new article
 ```bash
-npx zenn new:article
+pnpm zenn new:article
 ```
 Generates a new article file with a random ID and default frontmatter.
 
 ### Create new book
 ```bash
-npx zenn new:book
+pnpm zenn new:book
 ```
 Generates a new book directory structure.
 
 ### List articles
 ```bash
-npx zenn list:articles
+pnpm zenn list:articles
 ```
 
 ### List books
 ```bash
-npx zenn list:books
+pnpm zenn list:books
 ```
 
 ## Article Frontmatter Format
